@@ -3,49 +3,49 @@
 lockfile_version = 3
 
 [[tools.jactionlint]]
-version = "2.7.0"
+version = "2.7.1"
 backend = "packslip:github.com/jdx/jactionlint"
 specifiers = ["latest"]
 
 [tools.jactionlint."platforms.linux-arm64"]
-checksum = "sha256:a615936cb17f36a9a6472d3a402a0752403b49c5cf18c1820cdbc74012759fa4"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.7.0/jactionlint_2.7.0_linux_arm64.tar.gz"
+checksum = "sha256:a299fff0ccb1aafe4b34ad28912ba0325a45f712ead9cff7ed1a833f3ba78f74"
+url = "https://github.com/jdx/jactionlint/releases/download/v2.7.1/jactionlint_2.7.1_linux_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/jactionlint/.github/workflows/release.yaml"
 repository_ids = { repository = "1404951382" }
 
 [tools.jactionlint."platforms.linux-arm64-musl"]
-checksum = "sha256:a615936cb17f36a9a6472d3a402a0752403b49c5cf18c1820cdbc74012759fa4"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.7.0/jactionlint_2.7.0_linux_arm64.tar.gz"
+checksum = "sha256:a299fff0ccb1aafe4b34ad28912ba0325a45f712ead9cff7ed1a833f3ba78f74"
+url = "https://github.com/jdx/jactionlint/releases/download/v2.7.1/jactionlint_2.7.1_linux_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/jactionlint/.github/workflows/release.yaml"
 repository_ids = { repository = "1404951382" }
 
 [tools.jactionlint."platforms.linux-x64"]
-checksum = "sha256:a86405db17b2dd04c0b431d07da7c4cc3ff49f13f5b3c0f72d732d72af4bee7a"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.7.0/jactionlint_2.7.0_linux_amd64.tar.gz"
+checksum = "sha256:4aea8bb6a67b0a08820d6990a9abcede410ceff0b357d51ae6c854840a53fdbb"
+url = "https://github.com/jdx/jactionlint/releases/download/v2.7.1/jactionlint_2.7.1_linux_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/jactionlint/.github/workflows/release.yaml"
 repository_ids = { repository = "1404951382" }
 
 [tools.jactionlint."platforms.linux-x64-musl"]
-checksum = "sha256:a86405db17b2dd04c0b431d07da7c4cc3ff49f13f5b3c0f72d732d72af4bee7a"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.7.0/jactionlint_2.7.0_linux_amd64.tar.gz"
+checksum = "sha256:4aea8bb6a67b0a08820d6990a9abcede410ceff0b357d51ae6c854840a53fdbb"
+url = "https://github.com/jdx/jactionlint/releases/download/v2.7.1/jactionlint_2.7.1_linux_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/jactionlint/.github/workflows/release.yaml"
 repository_ids = { repository = "1404951382" }
 
 [tools.jactionlint."platforms.macos-arm64"]
-checksum = "sha256:2d5b5cad53212b5d6eee235596715c24d25acbcdbe73e347fe49785395458814"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.7.0/jactionlint_2.7.0_darwin_arm64.tar.gz"
+checksum = "sha256:963e891df3b04f4144ce1add18fcb3e7d54d2b56c9d8f2f4546eaadd29960bd7"
+url = "https://github.com/jdx/jactionlint/releases/download/v2.7.1/jactionlint_2.7.1_darwin_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/jactionlint/.github/workflows/release.yaml"
 repository_ids = { repository = "1404951382" }
 
 [tools.jactionlint."platforms.macos-x64"]
-checksum = "sha256:a383f17a2d5cc1b26bc5a0e531175704a94ac2b08abbb5f6d46027f36fa3a244"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.7.0/jactionlint_2.7.0_darwin_amd64.tar.gz"
+checksum = "sha256:4da430868f461f8bff338bf2abadbbae1b7efe2b69113df2cd8f2c01c3fbcdd8"
+url = "https://github.com/jdx/jactionlint/releases/download/v2.7.1/jactionlint_2.7.1_darwin_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/jactionlint/.github/workflows/release.yaml"
 repository_ids = { repository = "1404951382" }
 
 [tools.jactionlint."platforms.windows-x64"]
-checksum = "sha256:61909e844575bf04f0418df0d1e1aa2674bff760597f85fa64eccbcee5cfdc86"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.7.0/jactionlint_2.7.0_windows_amd64.zip"
+checksum = "sha256:acf967bc9d07d2094ceb5b7a66f437cc5621dd9d58e3f3b63834e682ef72c21d"
+url = "https://github.com/jdx/jactionlint/releases/download/v2.7.1/jactionlint_2.7.1_windows_amd64.zip"
 signer = "sigstore-oidc:https://github.com/jdx/jactionlint/.github/workflows/release.yaml"
 repository_ids = { repository = "1404951382" }
 
@@ -137,51 +137,51 @@ url = "https://github.com/typst/typst/releases/download/v0.15.1/typst-x86_64-pc-
 url_api = "https://api.github.com/repos/typst/typst/releases/assets/480303335"
 
 [[tools.typstyle]]
-version = "0.15.3"
+version = "0.15.4"
 backend = "aqua:typstyle-rs/typstyle"
 specifiers = ["latest"]
 
 [tools.typstyle."platforms.linux-arm64"]
-checksum = "sha256:3a8bcd929995904b4cd830cd9d6b1e620e5ed5ee9727198b1b5e2cc5f8cd48b8"
+checksum = "sha256:c46356b416adacba3d5860f2bd17858204bf62e26ba52fbdb81e811079871f4e"
 checksum_source = "mise-versions"
-url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.3/typstyle-aarch64-unknown-linux-gnu"
-url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/751380546"
+url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.4/typstyle-aarch64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/839681172"
 
 [tools.typstyle."platforms.linux-arm64-musl"]
-checksum = "sha256:3a8bcd929995904b4cd830cd9d6b1e620e5ed5ee9727198b1b5e2cc5f8cd48b8"
+checksum = "sha256:c46356b416adacba3d5860f2bd17858204bf62e26ba52fbdb81e811079871f4e"
 checksum_source = "mise-versions"
-url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.3/typstyle-aarch64-unknown-linux-gnu"
-url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/751380546"
+url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.4/typstyle-aarch64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/839681172"
 
 [tools.typstyle."platforms.linux-x64"]
-checksum = "sha256:e605da8ac55815bd343596210211994af02b54069bfd306f71d07c16542f74c2"
+checksum = "sha256:ac2069671cb114aa23fa922f7aca3344b5e982cdf97b78d8b577afc47ebe23c1"
 checksum_source = "mise-versions"
-url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.3/typstyle-x86_64-unknown-linux-gnu"
-url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/751380101"
+url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.4/typstyle-x86_64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/839680687"
 
 [tools.typstyle."platforms.linux-x64-musl"]
-checksum = "sha256:dee2de93d6218de1fb9f071edebab2e1fb7c33bf92dfde5008f56ee3126f5143"
+checksum = "sha256:3a07eccb9e7153354015b13911a50cbcc07c2b10afaf753e1f41e54076793537"
 checksum_source = "mise-versions"
-url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.3/typstyle-x86_64-unknown-linux-musl"
-url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/751379981"
+url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.4/typstyle-x86_64-unknown-linux-musl"
+url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/839680557"
 
 [tools.typstyle."platforms.macos-arm64"]
-checksum = "sha256:a895316b606319bf05764402ea151c179d7de496526c4060594c2c1a5edf1224"
+checksum = "sha256:e9f38e51a2572e0c967038d5fe656278730e8233f6dce06b6c45792decbcb381"
 checksum_source = "mise-versions"
-url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.3/typstyle-aarch64-apple-darwin"
-url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/751380797"
+url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.4/typstyle-aarch64-apple-darwin"
+url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/839681445"
 
 [tools.typstyle."platforms.macos-x64"]
-checksum = "sha256:04255bfcbb80734dfb2b3929cfb76cb9693c72b90ee4c68c931f7988eaff26db"
+checksum = "sha256:9876ae9ad6ddbcf2fdd531024c53a15c74cd97dcac9a6daa6b87a565350ec42d"
 checksum_source = "mise-versions"
-url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.3/typstyle-x86_64-apple-darwin"
-url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/751380315"
+url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.4/typstyle-x86_64-apple-darwin"
+url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/839680984"
 
 [tools.typstyle."platforms.windows-x64"]
-checksum = "sha256:840a9ba38bec7f669434743598c1407f3a5d85cf597c1cd3daa657bb842f4049"
+checksum = "sha256:e88855a78f2fc4582f0fa23a186c022d585657a718179024860e15f25586da3b"
 checksum_source = "mise-versions"
-url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.3/typstyle-x86_64-pc-windows-msvc.exe"
-url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/751380196"
+url = "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.4/typstyle-x86_64-pc-windows-msvc.exe"
+url_api = "https://api.github.com/repos/typstyle-rs/typstyle/releases/assets/839680835"
 
 [[tools.yamlfmt]]
 version = "0.21.0"

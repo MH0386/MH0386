@@ -196,3 +196,6 @@ scopes:
       pre-commit:
         include:
           - .pre-commit-config.yaml
+    barrier_files:
+      include:
+        - "**/*"

@@ -9,7 +9,7 @@ typst = "latest"
 tinymist = "latest"
 typstyle = "latest"
 # Checks for the YAML and GitHub Actions files in this repo.
-jactionlint = "latest"
+arbitre = "latest"
 yamlfmt = "latest"
 
 [env]
